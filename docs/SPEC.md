@@ -56,8 +56,8 @@ never wiped, at most one notification a day by default.
 
 **Calm.** Gentle, kind humour and smooth motion: a stickman yawning after a shift, a fly escaping an empty pocket. No drama, nothing that adds stress.
 
-- End of shift: the clock spins, the stickman stretches and yawns, earnings count up
-- Planned day off: the stickman naps in a hammock while a snowflake keeps the streak safe
+- End of shift: the clock spins, Kaos stretches and yawns, earnings count up
+- Planned day off: Kaos naps in a hammock while a snowflake keeps the streak safe
 - Payday: the payslip prints and he checks it with a magnifying glass
 - Possible short pay: he raises one eyebrow and taps the number (no alarms)
 - Overtime logged: he refills his coffee and the steam spells 'OT'
