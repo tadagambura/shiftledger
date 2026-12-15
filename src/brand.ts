@@ -39,7 +39,7 @@ export const brand: Brand = {
     danger: '#FF8A80',
     focus: '#93B4FF',
   },
-  premiumPerks: ['More than one job', 'Payslip checks against your logged shifts', 'Exports for your records', 'No ads, ever'],
+  premiumPerks: ['More than one job', 'Payslip checks against your logged shifts', 'No ads, ever'],
   privacyUrl: 'https://kaoticchainz.com/privacy',
   termsUrl: 'https://kaoticchainz.com/terms',
   supportEmail: 'hello@kaoticchainz.com',
