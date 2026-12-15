@@ -3,6 +3,7 @@ import { AdBanner } from '@/kit/ads';
 import { diffDays, formatDay, todayKey } from '@/kit/dates';
 import { useFeedback } from '@/kit/feedback';
 import { formatGBP } from '@/kit/money';
+import { spoken } from '@/kit/spoken';
 import { Button, Card, EmptyState, H1, IconButton, Muted, Row, Screen, Section, Stack, Strong } from '@/kit/ui';
 import { paidMinutes, shiftPay, type Shift } from '@/domain/shifts';
 import { useLedger } from '@/state/ledger';
@@ -13,12 +14,14 @@ function ShiftRow({ s }: { s: Shift }) {
   const job = l.jobs.find((j) => j.id === s.jobId);
   if (!job) return null;
   const mins = paidMinutes(s) ?? 0;
+  const when = `${formatDay(s.day)} · ${s.start}–${s.end}`;
+  const details = `${job.name} · ${Math.floor(mins / 60)}h${mins % 60 ? ` ${mins % 60}m` : ''}${s.multiplier > 1 ? ` · ×${s.multiplier}` : ''} · ${formatGBP(shiftPay(s, job))}${s.status === 'planned' ? ' · planned' : ''}`;
   return (
-    <Card onPress={() => router.push(`/shift?id=${s.id}`)} testID={`shift-${s.day}`} accessibilityLabel={`${job.name}, ${formatDay(s.day, 'long')}, ${s.start} to ${s.end}, ${s.status}`}>
+    <Card onPress={() => router.push(`/shift?id=${s.id}`)} testID={`shift-${s.day}`} accessibilityLabel={spoken(when, details)}>
       <Row style={{ justifyContent: 'space-between' }}>
         <Stack gap={2} style={{ flex: 1 }}>
-          <Strong>{`${formatDay(s.day)} · ${s.start}–${s.end}`}</Strong>
-          <Muted>{`${job.name} · ${Math.floor(mins / 60)}h${mins % 60 ? ` ${mins % 60}m` : ''}${s.multiplier > 1 ? ` · ×${s.multiplier}` : ''} · ${formatGBP(shiftPay(s, job))}${s.status === 'planned' ? ' · planned' : ''}`}</Muted>
+          <Strong>{when}</Strong>
+          <Muted>{details}</Muted>
         </Stack>
         <IconButton
           icon="trash-outline"
