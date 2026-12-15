@@ -17,7 +17,7 @@ export default function Today() {
     return (
       <Screen testID="today">
         <H1>ShiftLedger</H1>
-        <EmptyState icon="briefcase-outline" title="Add your job to start" body="Your hourly rate and payday are all ShiftLedger needs. Nothing leaves your phone." action={<Button title="Add my job" onPress={() => router.push('/job')} testID="add-job" />} />
+        <EmptyState icon="briefcase-outline" title="Add your job to start" body="Your hourly rate and payday are all ShiftLedger needs. We never see your numbers." action={<Button title="Add my job" onPress={() => router.push('/job')} testID="add-job" />} />
       </Screen>
     );
   }
