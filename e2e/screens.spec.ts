@@ -7,7 +7,7 @@ test('screens', async ({ page }) => {
   test.skip(!process.env.SCREENS, 'set SCREENS=1 to capture');
   await page.goto('/');
   await page.getByTestId('intro').waitFor();
-  for (let i = 0; i < 3; i++) await page.getByTestId('intro-next').click();
+  await page.getByTestId('intro-skip').click();
   await page.getByTestId('add-job').click();
   await page.getByTestId('job-name').fill('Café');
   await page.getByTestId('job-rate').fill('12.71');
