@@ -42,7 +42,7 @@ UK hourly workers with variable shifts, especially 18–35s with more than one e
 | Model | Detail |
 |---|---|
 | Free | Shift logging and pay estimate, with ads |
-| Premium | £34.99/year (shown first) or £3.49/month: unlimited jobs, payslip checks, forecasts, exports, every Arcade game in the app |
+| Premium | £34.99/year (shown first) or £3.49/month: unlimited jobs, payslip checks, every learning card, no ads, every Arcade game in the app |
 | Arcade games | £0.99 each, kept forever, or every game in the app with Premium |
 | KC All Access | £25 once (every Arcade game in every KC app, kept forever) plus £7.99/month or £79.99/year (Premium in every KC app). Needs a free KC account. |
 | Ads | Light, never on pay screens |
